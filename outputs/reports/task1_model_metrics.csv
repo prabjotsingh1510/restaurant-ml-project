@@ -1,0 +1,5 @@
+Model,MAE,RMSE,R²,CV R² Mean,CV R² Std
+Linear Regression,0.3078,0.3927,0.5014,0.4631,0.0218
+Decision Tree,0.2639,0.3601,0.5808,0.5061,0.0371
+Random Forest,0.2447,0.3312,0.6453,0.5906,0.0288
+Gradient Boosting,0.2491,0.3322,0.6432,0.6013,0.02
